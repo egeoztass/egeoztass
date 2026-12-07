@@ -1,4 +1,4 @@
-<img align="right" width="144" src="./sleeping-cat.svg" alt="Schrödinger’s cat asleep in a cardboard box">
+<img align="right" width="144" src="./box.svg" alt="Schrödinger’s cat asleep in a cardboard box">
 
 I’m Ege. I study how to check the work of AI agents and when it’s worth spending more time and tokens on another attempt.
 
