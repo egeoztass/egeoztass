@@ -1,6 +1,6 @@
 <img align="right" width="144" src="./box.svg" alt="Schrödinger’s cat asleep in a cardboard box">
 
-I’m Ege. I study how to check the work of AI agents and when it’s worth spending more time and tokens on another attempt.
+I’m Ege. I study how to make AI agents more efficient, accurate and secure.
 
 I build [Maintainer Queue](https://github.com/Bunch-Studio/maintainer-queue) and contribute to [Checkmate](https://github.com/bluewave-labs/Checkmate), where I added [SMS alerts](https://github.com/bluewave-labs/Checkmate/pull/3534) and [fixed silent email failures](https://github.com/bluewave-labs/Checkmate/pull/3837).
 
